@@ -1,3 +1,11 @@
+Github Action Workflow is an automated process that runs when a specific event happens in your GitHub repository. Whenever the new code push to the github repo , it automatically download the code ,run a test scan, build an app and deploy to the remote machine 
+
+Triggers, jobs and steps :- These are the main components of github action workflow. Trigger defines when the pipeline should execute , A job is a group of tasks that execute on a runner and steps means the indiviual task inside the job. 
+
+It  helps us to create a new branch like feature branch and to create a new files or upload a files in real project
+
+
+
 <div align="center">
 
 # 🎉 Congratulations prajwal366! 🎉
